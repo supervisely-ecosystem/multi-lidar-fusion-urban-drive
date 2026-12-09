@@ -1,0 +1,13 @@
+{
+  "name": "Multi-Lidar Urban Drive (Simulated)",
+  "description": "A simulated urban drive by 6 lidars and 6 cameras, merged into one 360° point cloud per frame, lidar mounts refined and points colored from the cameras.",
+  "type": "project",
+  "categories": [
+    "import",
+    "pointclouds",
+    "project",
+    "automotive"
+  ],
+  "icon": "https://raw.githubusercontent.com/supervisely-ecosystem/multi-lidar-fusion-urban-drive/master/cover.png",
+  "icon_cover": true
+}
