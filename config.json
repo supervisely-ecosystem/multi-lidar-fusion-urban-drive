@@ -9,5 +9,5 @@
     "automotive"
   ],
   "icon": "https://raw.githubusercontent.com/supervisely-ecosystem/multi-lidar-fusion-urban-drive/master/icon.png",
-  "icon_cover": false
+  "icon_cover": true
 }
